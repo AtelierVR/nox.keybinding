@@ -2,8 +2,7 @@
     "name": "Nox.KeyBinding",
     "rootNamespace": "",
     "references": [
-        "Unity.InputSystem"
-    ],
+        "Unity.InputSystem"],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
